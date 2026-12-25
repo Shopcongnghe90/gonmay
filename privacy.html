@@ -34,6 +34,8 @@
     <tr><td>Lịch và lời nhắc</td><td>Tìm và xoá sự kiện, lời nhắc cũ, lịch rác mà bạn chọn.</td><td>Không</td></tr>
     <tr><td>Tin nhắn SMS từ người lạ</td><td>Lọc tin rác, tin lừa đảo nếu bạn bật bộ lọc trong Cài đặt iPhone.</td><td>Không</td></tr>
     <tr><td>Camera trước</td><td>Tính năng «Bắt kẻ tò mò» của Ngăn bí mật, mặc định tắt. Xem mục 3.</td><td>Không</td></tr>
+    <tr><td>Camera, micro cho trang web</td><td>Chỉ khi một trang bạn mở trong trình duyệt riêng tư xin dùng và bạn đồng ý. App không tự quay hay ghi âm.</td><td>Gửi thẳng tới trang web đó, không qua chúng tôi</td></tr>
+    <tr><td>Tệp trong thư mục bạn chọn</td><td>«Dọn tệp»: tìm tệp trùng, tệp nặng trong đúng thư mục bạn chọn; xoá những tệp bạn xác nhận.</td><td>Không</td></tr>
     <tr><td>Face ID / mật mã</td><td>Mở «Ngăn bí mật». iOS tự xử lý nhận dạng; app chỉ nhận kết quả mở được hay không, không bao giờ thấy dữ liệu khuôn mặt.</td><td>Không</td></tr>
     <tr><td>Thông báo</td><td>Nhắc dọn hàng tuần nếu bạn bật. Đây là thông báo cục bộ do iPhone tự hẹn giờ.</td><td>Không</td></tr>
     <tr><td>Cài đặt, bộ nhớ quét, thống kê, lịch sử dọn</td><td>Lưu trên iPhone để lần sau quét nhanh hơn và để bạn xem lại.</td><td>Không</td></tr>
@@ -49,12 +51,13 @@
     <tr><td>Đo tốc độ mạng</td><td>Dữ liệu thử vô nghĩa, tới chongluadao.zeusvn.com.</td><td>Không</td></tr>
     <tr><td>Mật khẩu bị lộ?</td><td>Chỉ 5 ký tự đầu của mã băm SHA-1, tới dịch vụ <a href="https://haveibeenpwned.com/Privacy">Have I Been Pwned</a>. Mật khẩu không rời iPhone.</td><td>Chúng tôi không nhận được gì</td></tr>
     <tr><td>Bản đồ ảnh</td><td>Toạ độ nơi chụp, tới dịch vụ tên địa điểm của Apple. Không gửi ảnh.</td><td>Chúng tôi không nhận được gì</td></tr>
+    <tr><td>Ảnh, video đang nằm trên iCloud</td><td>Khi bạn xem lớn, nén hoặc cất vào Ngăn bí mật, iPhone tải bản gốc về từ Ảnh iCloud của chính bạn.</td><td>Chúng tôi không nhận được gì</td></tr>
     <tr><td>Trình duyệt riêng tư</td><td>App mở trang web bạn chọn; từ khoá tìm kiếm gửi tới DuckDuckGo. Các trang đó có chính sách riêng. App không giữ lịch sử và cookie sau khi đóng.</td><td>Chúng tôi không nhận được gì</td></tr>
   </table>
   <p>Như với mọi trang web, máy chủ nhìn thấy địa chỉ IP của bạn khi app kết nối tới, và có thể ghi vào nhật ký kỹ thuật để giữ dịch vụ chạy ổn định và chống phá hoại. Bạn đừng ghi thông tin riêng tư của mình vào ô tra cứu hay ghi chú báo số.</p>
 
   <h2>3. Camera và «Bắt kẻ tò mò»</h2>
-  <p>Tính năng này mặc định tắt. Nếu bạn đặt mã riêng cho Ngăn bí mật và tự bật lên, app sẽ chụp một ảnh bằng camera trước khi có người nhập sai mã đủ số lần bạn chọn. Khi tính năng đang bật, màn khoá của ngăn có dòng báo rõ việc này. Ảnh chỉ nằm trong Ngăn bí mật trên iPhone, không gửi đi đâu, không dùng để nhận dạng khuôn mặt. Bạn xem, xoá ảnh hoặc tắt tính năng bất cứ lúc nào.</p>
+  <p>Tính năng này mặc định tắt. Nếu bạn đặt mã riêng cho Ngăn bí mật và tự bật lên, app sẽ chụp một ảnh bằng camera trước khi có người nhập sai mã đủ số lần bạn chọn. Khi tính năng đang bật, màn khoá của ngăn có dòng báo rõ việc này. Ảnh nằm trong Ngăn bí mật trên iPhone, app không tải lên đâu cả (có thể nằm trong bản sao lưu iPhone của chính bạn), không dùng để nhận dạng khuôn mặt. Bạn xem, xoá ảnh hoặc tắt tính năng bất cứ lúc nào.</p>
 
   <h2>4. Mua trong app</h2>
   <p>Việc mua Gọn Máy Pro và Gói VIP (mua một lần) do Apple xử lý qua App Store. ZeusVN không nhận được thông tin thẻ, tên hay email của bạn. App kiểm tra giao dịch ngay trên iPhone bằng StoreKit của Apple, không gửi tới máy chủ nào của chúng tôi. Apple xử lý dữ liệu thanh toán theo <a href="https://www.apple.com/legal/privacy/">chính sách riêng tư của Apple</a>.</p>
@@ -89,7 +92,8 @@
     <li><strong>Contacts</strong> — to find and merge duplicates and export a vCard backup on request. Processed on device only; a vCard file leaves the device only if you share it yourself.</li>
     <li><strong>Calendars and reminders</strong> — to remove old events, reminders and spam calendars you select. On device only.</li>
     <li><strong>SMS from unknown senders</strong> — filtered on device if you turn the filter on in iPhone Settings. Never sent anywhere.</li>
-    <li><strong>Front camera</strong> — only for the optional vault feature described below.</li>
+    <li><strong>Camera and microphone</strong> — the front camera is used for the optional vault feature described below. A website you open in the private browser may also ask for the camera or microphone; iOS asks you first and the data goes directly to that site, not to us.</li>
+    <li><strong>Files in a folder you pick</strong> — to find duplicate and large files and delete the ones you confirm. On device only.</li>
     <li><strong>Face ID / passcode</strong> — to unlock the Private Vault. Authentication is handled by iOS; the app never receives biometric data.</li>
     <li><strong>Notifications</strong> — an optional weekly local reminder; no push server.</li>
     <li><strong>Settings, scan cache, stats and history</strong> — stored locally on your iPhone.</li>
@@ -102,11 +106,12 @@
     <li><strong>Speed test</strong> — meaningless test data exchanged with chongluadao.zeusvn.com.</li>
     <li><strong>Leaked-password check</strong> — only the first 5 characters of the SHA-1 hash are sent to <a href="https://haveibeenpwned.com/Privacy">Have I Been Pwned</a>. The password never leaves your iPhone.</li>
     <li><strong>Photo map</strong> — coordinates of photo places are sent to Apple to get place names. The photos are not sent.</li>
+    <li><strong>Originals stored in iCloud</strong> — when you preview, compress or move an item to the vault, iOS downloads the original from your own iCloud Photos.</li>
     <li><strong>Private browser</strong> — opens the websites you choose; searches go to DuckDuckGo. Those sites have their own policies. The app keeps no history or cookies after it is closed.</li>
   </ul>
   <p>As with any website, a server sees your IP address when the app connects to it and may write it to technical logs used to keep the service running and prevent abuse.</p>
   <h3>Camera and wrong vault codes</h3>
-  <p>This feature is off by default. If you set a separate vault code and turn it on, the app takes one photo with the front camera after the number of wrong codes you choose. While it is on, the vault's lock screen shows a clear notice. The photo stays in the Private Vault on your iPhone, is never uploaded and is not used for face recognition. You can view it, delete it or turn the feature off at any time.</p>
+  <p>This feature is off by default. If you set a separate vault code and turn it on, the app takes one photo with the front camera after the number of wrong codes you choose. While it is on, the vault's lock screen shows a clear notice. The photo stays in the Private Vault on your iPhone, is never uploaded by the app (it may be part of your own iPhone backup) and is not used for face recognition. You can view it, delete it or turn the feature off at any time.</p>
   <h3>Purchases</h3>
   <p>Purchases are processed by Apple. We do not receive your payment details, name or email. Transactions are verified on device with Apple's StoreKit.</p>
   <h3>What we don't do</h3>
